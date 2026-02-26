@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pandas
+faiss-cpu
+sentence-transformers
+torch
+python-multipart
+openpyxl
+numpy
+streamlit
+requests

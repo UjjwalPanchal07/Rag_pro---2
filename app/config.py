@@ -1,0 +1,8 @@
+BASE_RFP_PATH = "data/rfps"
+
+EMBEDDING_MODEL = "BAAI/bge-base-en"
+CROSS_ENCODER_MODEL = "cross-encoder/ms-marco-MiniLM-L-6-v2"
+
+SIMILARITY_THRESHOLD = 0.70
+RERANK_THRESHOLD = 0.50
+TOP_K = 10
